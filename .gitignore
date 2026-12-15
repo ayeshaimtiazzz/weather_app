@@ -1,0 +1,33 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- Database (created automatically on first run) ----------
+*.db
+*.db-journal
+*.sqlite3
+
+# ---------- Secrets (API keys) ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Node / frontend ----------
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# ---------- Editors and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
