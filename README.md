@@ -1,7 +1,9 @@
 # Weather App - PM Accelerator Tech Assignment
 
 **Author:** Ayesha Imtiaz
+
 **Assessment completed:** **Full Stack**: Tech Assessment #1 (Frontend) **and** Tech Assessment #2 (Backend)
+
 **Demo video:** (https://drive.google.com/file/d/1e7A3EdT-zl0FVPhJjB8gPLc3taMwhUW4/view?usp=sharing)
 
 A full-stack weather app: search any place by city, landmark, postal code or GPS coordinates; get the
